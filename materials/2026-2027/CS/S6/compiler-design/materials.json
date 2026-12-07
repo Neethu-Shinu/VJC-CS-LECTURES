@@ -1,0 +1,7 @@
+{"materials":[
+{"title":"Introduction to Compiler Design","category":"Lecture Notes","module":"module-01","file":"modules/module-01/intro-compiler-design.md","description":"DEMONSTRATION MATERIAL"},
+{"title":"Phases of a Compiler","category":"Lecture Notes","module":"module-01","file":"modules/module-01/phases-of-a-compiler.md","description":"DEMONSTRATION MATERIAL"},
+{"title":"Lexical Analysis Notes","category":"Lecture Notes","module":"module-02","file":"modules/module-02/lexical-analysis-notes.md","description":"DEMONSTRATION MATERIAL"},
+{"title":"Practice Assignment 1","category":"Assignments","module":"module-01","file":"assignments/practice-assignment-1.md","description":"DEMONSTRATION MATERIAL"},
+{"title":"Simple Token Counter","category":"Sample Programs","module":"module-02","file":"sample-programs/token_counter.py","description":"DEMONSTRATION MATERIAL"}
+]}
